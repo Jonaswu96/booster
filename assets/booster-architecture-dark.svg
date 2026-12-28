@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 270" width="880" height="270" role="img" aria-label="BOOSTER Workflow Architecture">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="878" height="268" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Top micro header -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">
+    <rect x="24" y="18" width="8" height="8" rx="1.5" fill="#38BDF8"/>
+    <rect x="35" y="18" width="8" height="8" rx="1.5" fill="#475569" fill-opacity="0.45"/>
+    <text x="52" y="26">BOOSTER EXECUTION &amp; FEEDBACK LOOP</text>
+  </g>
+
+  <!-- Col 1: Input -->
+  <rect x="24" y="92" width="142" height="82" rx="10" fill="#111A2E" stroke="#263449" stroke-width="1.2"/>
+  <text x="95" y="122" text-anchor="middle" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#F8FAFC">Brief Input</text>
+  <text x="95" y="142" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">1-sentence prompt</text>
+  <text x="95" y="158" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">+ workspace context</text>
+
+  <!-- Arrows from Input to 3-Tier Router -->
+  <path d="M 166 133 L 196 133 L 196 72 L 218 72" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+  <path d="M 166 133 L 218 133" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+  <path d="M 166 133 L 196 133 L 196 194 L 218 194" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+
+  <!-- Col 2: 3-Tier Router -->
+  <rect x="224" y="46" width="208" height="50" rx="8" fill="#111A2E" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="238" y="67" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="600" fill="#F59E0B">Tier 1 · Irreversible / Conflicting</text>
+  <text x="238" y="84" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">1-turn A/B clarify (HITL)</text>
+
+  <rect x="224" y="108" width="208" height="50" rx="8" fill="#111A2E" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="238" y="129" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="600" fill="#38BDF8">Tier 2 · Reversible / Brief</text>
+  <text x="238" y="146" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Default draft + 2 options</text>
+
+  <rect x="224" y="170" width="208" height="50" rx="8" fill="#111A2E" stroke="#34D399" stroke-width="1.2"/>
+  <text x="238" y="191" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="600" fill="#34D399">Tier 3 · Clear / Low-Risk</text>
+  <text x="238" y="208" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Direct delivery (0 turns)</text>
+
+  <!-- Arrows from Router to Deliverable -->
+  <path d="M 432 72 L 456 72 L 456 133 L 480 133" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+  <path d="M 432 133 L 480 133" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+  <path d="M 432 194 L 456 194 L 456 133 L 480 133" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+
+  <!-- Col 3: Structured Deliverable -->
+  <rect x="486" y="74" width="174" height="118" rx="10" fill="#111A2E" stroke="#263449" stroke-width="1.2"/>
+  <text x="573" y="100" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">Structured Output</text>
+  <line x1="502" y1="111" x2="644" y2="111" stroke="#1E293B" stroke-width="1"/>
+  <text x="502" y="130" font-family="ui-monospace, monospace" font-size="10.5" fill="#38BDF8">+ 3-Line Header</text>
+  <text x="502" y="148" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">+ Track A (Doc)</text>
+  <text x="502" y="164" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">+ Track B (Code/Spec)</text>
+  <text x="502" y="180" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">+ Check / Negative Test</text>
+
+  <!-- Arrow to Feedback Loop -->
+  <path d="M 660 133 L 690 133" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+
+  <!-- Col 4: Rework Oracles & Deletion Sweep -->
+  <rect x="696" y="64" width="160" height="62" rx="9" fill="#111A2E" stroke="#263449" stroke-width="1.2"/>
+  <text x="776" y="88" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">/booster-retro</text>
+  <text x="776" y="106" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">Local PII-redacted JSONL</text>
+
+  <rect x="696" y="142" width="160" height="62" rx="9" fill="#111A2E" stroke="#263449" stroke-width="1.2"/>
+  <text x="776" y="166" text-anchor="middle" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">Oracles &amp; Sweep</text>
+  <text x="776" y="184" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">run_oracles.py / prune</text>
+
+  <!-- Vertical connector between Col 4 boxes -->
+  <path d="M 776 126 L 776 138" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arr-dark)"/>
+  <!-- Feedback loop line returning bottom to Router -->
+  <path d="M 776 204 L 776 244 L 328 244 L 328 225" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arr-dark)"/>
+  <text x="552" y="238" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#38BDF8">regression feedback &amp; periodic rule pruning</text>
+</svg>

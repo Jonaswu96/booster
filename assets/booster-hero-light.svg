@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="880" height="210" role="img" aria-label="BOOSTER Header Banner">
+  <rect x="1" y="1" width="878" height="208" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <!-- Subtle right-hand 2D mosaic field -->
+  <g>
+    <rect x="723" y="24" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="762" y="24" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="801" y="24" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="814" y="24" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="840" y="24" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="736" y="37" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="749" y="37" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="788" y="37" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="801" y="37" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="814" y="37" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="827" y="37" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="840" y="37" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="684" y="50" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="710" y="50" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="801" y="50" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="827" y="50" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="840" y="50" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="762" y="63" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="775" y="63" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="788" y="63" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="801" y="63" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="814" y="63" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="827" y="63" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="840" y="63" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="697" y="76" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="736" y="76" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="775" y="76" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="814" y="76" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="827" y="76" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="840" y="76" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="723" y="89" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="762" y="89" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="775" y="89" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="788" y="89" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="801" y="89" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="840" y="89" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="697" y="102" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="723" y="102" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="736" y="102" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="762" y="102" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="788" y="102" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="814" y="102" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="684" y="115" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="697" y="115" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="814" y="115" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="827" y="115" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="840" y="115" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="710" y="128" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="749" y="128" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="788" y="128" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="814" y="128" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="827" y="128" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="840" y="128" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="697" y="141" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="736" y="141" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="749" y="141" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="775" y="141" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="814" y="141" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="827" y="141" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="840" y="141" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="749" y="154" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="775" y="154" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="788" y="154" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="801" y="154" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="814" y="154" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="840" y="154" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="723" y="167" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="736" y="167" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="749" y="167" width="10" height="10" rx="2" fill="#0284C7" fill-opacity="0.16"/>
+    <rect x="762" y="167" width="10" height="10" rx="2" fill="#94A3B8" fill-opacity="0.18"/>
+    <rect x="775" y="167" width="10" height="10" rx="2" fill="#CBD5E1" fill-opacity="0.35"/>
+  </g>
+  <!-- Left 2D mosaic syringe emblem container -->
+  <rect x="40" y="39" width="132" height="132" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g>
+    <rect x="139" y="57" width="7" height="7" rx="1.5" fill="#38BDF8"/>
+    <rect x="130" y="66" width="7" height="7" rx="1.5" fill="#38BDF8"/>
+    <rect x="148" y="66" width="7" height="7" rx="1.5" fill="#38BDF8"/>
+    <rect x="121" y="75" width="7" height="7" rx="1.5" fill="#475569"/>
+    <rect x="103" y="84" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="112" y="84" width="7" height="7" rx="1.5" fill="#475569"/>
+    <rect x="121" y="84" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="94" y="93" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="103" y="93" width="7" height="7" rx="1.5" fill="#0284C7"/>
+    <rect x="112" y="93" width="7" height="7" rx="1.5" fill="#38BDF8"/>
+    <rect x="121" y="93" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="85" y="102" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="94" y="102" width="7" height="7" rx="1.5" fill="#0284C7"/>
+    <rect x="103" y="102" width="7" height="7" rx="1.5" fill="#0284C7"/>
+    <rect x="112" y="102" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="76" y="111" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="85" y="111" width="7" height="7" rx="1.5" fill="#475569"/>
+    <rect x="94" y="111" width="7" height="7" rx="1.5" fill="#0284C7"/>
+    <rect x="103" y="111" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="67" y="120" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="76" y="120" width="7" height="7" rx="1.5" fill="#475569"/>
+    <rect x="85" y="120" width="7" height="7" rx="1.5" fill="#475569"/>
+    <rect x="94" y="120" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="76" y="129" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="85" y="129" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="67" y="138" width="7" height="7" rx="1.5" fill="#475569"/>
+    <rect x="58" y="147" width="7" height="7" rx="1.5" fill="#0F172A"/>
+    <rect x="67" y="147" width="7" height="7" rx="1.5" fill="#475569"/>
+  </g>
+  <!-- Typography -->
+  <text x="200" y="92" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="4" fill="#0F172A">BOOSTER</text>
+  <rect x="444" y="64" width="54" height="24" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="1"/>
+  <text x="471" y="80" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#0284C7">v1.0</text>
+  <text x="202" y="124" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#475569">Lightweight Collaboration Protocol &amp; Local Rework Oracles</text>
+  <!-- Minimalist capability pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#334155">
+    <rect x="200" y="142" width="118" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="259" y="159" text-anchor="middle">SKILL.md Spec</text>
+    <rect x="328" y="142" width="124" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="390" y="159" text-anchor="middle">Zero-Dep Python</text>
+    <rect x="462" y="142" width="138" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="531" y="159" text-anchor="middle">Local-First Retro</text>
+  </g>
+</svg>

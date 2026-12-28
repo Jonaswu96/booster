@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="BOOSTER 2D Mosaic Syringe Mark">
+  <rect x="4" y="4" width="152" height="152" rx="24" fill="#0F172A"/>
+  <rect x="4.5" y="4.5" width="151" height="151" rx="23.5" fill="none" stroke="#1E293B" stroke-width="1"/>
+  <g>
+    <rect x="120" y="21" width="9" height="9" rx="2" fill="#7DD3FC"/>
+    <rect x="109" y="32" width="9" height="9" rx="2" fill="#7DD3FC"/>
+    <rect x="131" y="32" width="9" height="9" rx="2" fill="#7DD3FC"/>
+    <rect x="98" y="43" width="9" height="9" rx="2" fill="#94A3B8"/>
+    <rect x="76" y="54" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="87" y="54" width="9" height="9" rx="2" fill="#94A3B8"/>
+    <rect x="98" y="54" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="65" y="65" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="76" y="65" width="9" height="9" rx="2" fill="#38BDF8"/>
+    <rect x="87" y="65" width="9" height="9" rx="2" fill="#7DD3FC"/>
+    <rect x="98" y="65" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="54" y="76" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="65" y="76" width="9" height="9" rx="2" fill="#38BDF8"/>
+    <rect x="76" y="76" width="9" height="9" rx="2" fill="#38BDF8"/>
+    <rect x="87" y="76" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="43" y="87" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="54" y="87" width="9" height="9" rx="2" fill="#94A3B8"/>
+    <rect x="65" y="87" width="9" height="9" rx="2" fill="#38BDF8"/>
+    <rect x="76" y="87" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="32" y="98" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="43" y="98" width="9" height="9" rx="2" fill="#94A3B8"/>
+    <rect x="54" y="98" width="9" height="9" rx="2" fill="#94A3B8"/>
+    <rect x="65" y="98" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="43" y="109" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="54" y="109" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="32" y="120" width="9" height="9" rx="2" fill="#94A3B8"/>
+    <rect x="21" y="131" width="9" height="9" rx="2" fill="#E2E8F0"/>
+    <rect x="32" y="131" width="9" height="9" rx="2" fill="#94A3B8"/>
+  </g>
+</svg>

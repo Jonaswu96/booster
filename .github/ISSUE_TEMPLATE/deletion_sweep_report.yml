@@ -1,0 +1,32 @@
+name: "协议规则精简反馈 (Deletion Sweep)"
+description: "在新一代模型上验证某条约束已可安全移除时，提交精简建议"
+title: "[Deletion Sweep] "
+labels: ["deletion-sweep"]
+body:
+  - type: input
+    id: new_model
+    attributes:
+      label: "测试模型版本"
+      placeholder: "例如：Claude / Gemini / GPT 新版本"
+    validations:
+      required: true
+  - type: textarea
+    id: removed_rule
+    attributes:
+      label: "建议移除的规则条款"
+    validations:
+      required: true
+  - type: textarea
+    id: oracle_evidence
+    attributes:
+      label: "回归测试说明"
+      description: "说明移除该条款后，相关回归用例的测试结果。"
+    validations:
+      required: true
+  - type: checkboxes
+    id: compliance_confirm
+    attributes:
+      label: "隐私与开源许可确认（必选）"
+      options:
+        - label: "我已确认内容不含未脱敏隐私或商业机密，并同意按本仓库 MIT License 共享。"
+          required: true

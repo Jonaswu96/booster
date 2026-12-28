@@ -1,0 +1,91 @@
+name: "返工用例与校验规则提交 (Rework Case)"
+description: "提交实际使用中遇到的计算偏差、越权风险或遗漏约束案例（提交前请先完成脱敏）"
+title: "[Rework Case] "
+labels: ["rework-case", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请确认内容已去除敏感信息（可使用 `python scripts/booster_retro.py export-issue` 生成脱敏内容）。如不慎误传隐私或商业机密，请立即清空正文并参考仓库 `SECURITY.md` 联系维护者清理。
+  - type: input
+    id: model
+    attributes:
+      label: "所用模型 (Model)"
+      placeholder: "例如：claude-sonnet / gemini-flash / gpt-5 / deepseek"
+    validations:
+      required: true
+  - type: dropdown
+    id: artifact_type
+    attributes:
+      label: "产物类型 (Artifact Type)"
+      options:
+        - GENERAL_DOC
+        - VIBE_PROTO
+        - WORKFLOW
+        - SKILL
+        - PRD
+        - HTML_UI
+        - OTHER
+    validations:
+      required: true
+  - type: dropdown
+    id: failure_mode
+    attributes:
+      label: "问题分类 (Failure Mode)"
+      options:
+        - SEMANTIC_BUG
+        - SAV_OVERREACH
+        - CONTEXT_BLEED
+        - MISSING_CONSTRAINT
+        - OVERENGINEERING
+        - PREMISE_BLINDNESS
+    validations:
+      required: true
+  - type: textarea
+    id: dirty_input
+    attributes:
+      label: "脱敏后的原始输入 (Redacted Input)"
+      description: "请使用 <NAME> / <PHONE_MASKED> / user@example.com 替换真实敏感信息。"
+    validations:
+      required: true
+  - type: textarea
+    id: ai_wrong
+    attributes:
+      label: "初版产出问题 (Initial Issue)"
+    validations:
+      required: true
+  - type: textarea
+    id: human_fix
+    attributes:
+      label: "人工修正方案 (Human Fix)"
+    validations:
+      required: true
+  - type: input
+    id: oracle_invariant
+    attributes:
+      label: "需满足的业务或安全约束 (Invariant)"
+      placeholder: "例如：总计需等于各分类之和，且保留负向调账记录"
+    validations:
+      required: true
+  - type: input
+    id: oracle_negative
+    attributes:
+      label: "反向测试样本 (Negative Test Case)"
+      placeholder: "例如：传入 -2.5 负数记录时，过滤负数的实现应触发断言失败"
+    validations:
+      required: true
+  - type: textarea
+    id: oracle_code
+    attributes:
+      label: "校验断言或核查规则（可选）"
+      render: python
+  - type: checkboxes
+    id: compliance_confirm
+    attributes:
+      label: "隐私脱敏与开源许可确认（必选）"
+      description: "如误传敏感内容，请立即清空正文并按 SECURITY.md 联系维护者处理。"
+      options:
+        - label: "我已确认提交内容不包含真实个人隐私、雇主/客户商业机密、私有路径或 API 密钥。"
+          required: true
+        - label: "我确认拥有提交该内容的合法权利（未直接复制受限许可第三方原稿），并同意按本仓库 MIT License 开源纳入测试用例库。"
+          required: true

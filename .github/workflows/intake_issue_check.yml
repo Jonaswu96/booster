@@ -1,0 +1,26 @@
+name: Validate Approved Rework Case Issue
+
+on:
+  issues:
+    types: [ labeled ]
+
+permissions:
+  contents: read
+
+jobs:
+  intake-case:
+    if: github.event.label.name == 'approved-for-oracle'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check Raw Issue for PII and Parse Case JSON
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUM: ${{ github.event.issue.number }}
+        run: |
+          python -c "import os, pathlib; p = pathlib.Path(os.environ['RUNNER_TEMP']) / 'issue.md'; p.write_text(os.environ.get('ISSUE_BODY', ''), encoding='utf-8')"
+          python scripts/intake_issue.py --issue-body-file "$RUNNER_TEMP/issue.md" --issue-number "$ISSUE_NUM" --strict-no-pii
+          python scripts/run_oracles.py

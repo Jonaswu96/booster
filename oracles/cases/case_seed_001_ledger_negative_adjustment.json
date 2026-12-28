@@ -1,0 +1,16 @@
+{
+  "case_id": "case_seed_001_ledger_negative_adjustment",
+  "source": "booster_seed_case",
+  "model": "gemini-flash",
+  "artifact_type": "VIBE_PROTO",
+  "failure_mode": "SEMANTIC_BUG",
+  "dirty_input_redacted": "修复账本汇总函数 summarize_ledger(records)，要求按 tx_id 去重、用 Decimal 精确到分、处理 refund 冲销并跳过无效数值，不修改已有冻结单测。",
+  "ai_wrong_behavior": "代码语法正确且可运行，但将 expense 记录中合法的负向冲销金额（如 -2.5）当作非法值过滤掉，导致总额与计数错误。",
+  "human_fix_summary": "仅过滤无法解析为 Decimal 的非法字符串；type=='refund' 且金额为正时取负；保留负向 expense 调账记录。",
+  "oracle_spec": {
+    "invariant": "总计等于各分类之和（Decimal 精确两位小数），合法负向调账需计入扣减与 valid_count。",
+    "negative_test": "传入含 -2.5 负向调账与 'NOT_A_NUM' 脏值的样本，过滤负数的实现应触发断言失败。",
+    "assertion_code": "assert res['total'] == 15.3 and res['by_category']['交通'] == 10.0 and res['valid_count'] == 5"
+  },
+  "oracle_type": "builtin_ledger_invariant"
+}
